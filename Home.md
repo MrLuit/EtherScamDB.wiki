@@ -1,8 +1,9 @@
 # EtherScamDB - An Ethereum Scam Database
 
-### Purpose: 
+## Purpose: 
 ###### EtherScamDB is a tool that aims to address the lack of available open-source security tools.
 
+## Usage:
 #### How to use:
 1) Navigate to the hosted version at https://etherscamdb.info
 
